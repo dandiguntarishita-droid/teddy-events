@@ -8,7 +8,7 @@ export default function Hero() {
       <div className="hero-background">
         <img
           src="/images/teddy_events_page_02.jpg"
-          alt="TEDDY EVENTS wedding mandap decoration"
+          alt="Wedding mandap decoration by TEDDY EVENTS in Nellore, Andhra Pradesh"
         />
       </div>
 
@@ -23,7 +23,7 @@ export default function Hero() {
           transition={{ duration: 1 }}
         >
           <Sparkles size={15} />
-          <span>EVENTS • CELEBRATIONS • MEMORIES</span>
+          <span>NELLORE • EVENTS • CELEBRATIONS</span>
         </motion.div>
 
         <motion.h1
@@ -43,8 +43,9 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.5 }}
         >
-          From beautiful weddings to unforgettable celebrations,
-          we turn your special occasions into timeless memories.
+          TEDDY EVENTS is a photography and event services team
+          in Nellore, creating beautiful weddings, pre-wedding
+          shoots and unforgettable celebrations.
         </motion.p>
 
         <motion.div
@@ -85,7 +86,7 @@ export default function Hero() {
       </motion.a>
 
       <div className="hero-side-text">
-        ANDHRA PRADESH • INDIA
+        NELLORE • ANDHRA PRADESH • INDIA
       </div>
     </section>
   );
