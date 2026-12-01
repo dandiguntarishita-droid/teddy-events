@@ -21,7 +21,7 @@ export default function About() {
         >
           <img
             src="/images/teddy_events_page_06.jpg"
-            alt="TEDDY EVENTS floral stage decoration"
+            alt="Floral wedding stage decoration by TEDDY EVENTS in Nellore"
             className="about-image"
             loading="lazy"
           />
@@ -57,18 +57,23 @@ export default function About() {
           </h2>
 
           <p className="about-description">
-            At TEDDY EVENTS, we believe every celebration
-            deserves something extraordinary.
-            From beautiful weddings and joyful birthdays
-            to elegant receptions and special family occasions,
-            we bring creativity, passion and thoughtful planning
-            to every event.
+            TEDDY EVENTS is an event photography and celebration
+            services team based in Nellore, Andhra Pradesh.
+            We believe every celebration deserves something
+            extraordinary.
+          </p>
+
+          <p className="about-description">
+            From beautiful weddings, pre-wedding shoots and
+            joyful birthdays to elegant engagements, receptions
+            and special family occasions, we bring creativity,
+            passion and thoughtful planning to every event.
           </p>
 
           <p className="about-description">
             With 68 events completed, our focus is on creating
             memorable experiences and capturing the moments
-            that matter most.
+            that matter most to families across Nellore.
           </p>
 
           <a href="#services" className="about-link">
