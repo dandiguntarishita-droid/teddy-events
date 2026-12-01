@@ -20,7 +20,7 @@ const services = [
     number: "01",
     title: "Wedding Celebrations",
     description:
-      "Beautifully planned weddings filled with elegance, love and unforgettable memories.",
+      "Beautiful wedding celebrations, elegant decorations and memorable wedding photography in Nellore.",
     image: "/images/teddy_events_page_02.jpg",
     icon: Heart,
   },
@@ -28,7 +28,7 @@ const services = [
     number: "02",
     title: "Birthday Celebrations",
     description:
-      "Creative birthday experiences designed to make every celebration special.",
+      "Creative birthday party decorations, themed backdrops and special birthday celebrations in Nellore.",
     image: "/images/teddy_events_page_01.jpg",
     icon: Cake,
   },
@@ -36,7 +36,7 @@ const services = [
     number: "03",
     title: "Engagement Ceremonies",
     description:
-      "Elegant engagement celebrations for the beginning of a beautiful journey.",
+      "Elegant engagement decorations, ceremony arrangements and photography for your special day.",
     image: "/images/teddy_events_page_04.jpg",
     icon: Gem,
   },
@@ -44,7 +44,7 @@ const services = [
     number: "04",
     title: "Reception Events",
     description:
-      "Sophisticated reception experiences with beautiful event styling.",
+      "Beautiful reception stage decorations, event styling and memorable celebration experiences.",
     image: "/images/teddy_events_page_05.jpg",
     icon: PartyPopper,
   },
@@ -52,7 +52,7 @@ const services = [
     number: "05",
     title: "Baby Showers",
     description:
-      "Celebrate precious new beginnings with beautiful decorations and thoughtful details.",
+      "Beautiful baby shower decorations, themed backdrops and thoughtful celebration details.",
     image: "/images/teddy_events_page_10.jpg",
     icon: Baby,
   },
@@ -60,7 +60,7 @@ const services = [
     number: "06",
     title: "Anniversary Celebrations",
     description:
-      "Celebrate milestones and treasured memories with a personal touch.",
+      "Personalized anniversary decorations and memorable celebrations for life's special milestones.",
     image: "/images/teddy_events_page_12.jpg",
     icon: CalendarHeart,
   },
@@ -68,7 +68,7 @@ const services = [
     number: "07",
     title: "Complete Event Management",
     description:
-      "From initial planning to event execution, we help bring your vision to life.",
+      "Event planning, creative decoration and coordinated arrangements for celebrations in Nellore.",
     image: "/images/teddy_events_page_07.jpg",
     icon: Sparkles,
   },
@@ -76,7 +76,7 @@ const services = [
     number: "08",
     title: "Photography & Videography",
     description:
-      "Preserving your special occasions through beautiful visual storytelling.",
+      "Wedding photography, pre-wedding shoots and event videography to preserve your precious memories.",
     image: "/images/teddy_events_page_08.jpg",
     icon: Camera,
   },
@@ -86,7 +86,6 @@ export default function Services() {
   const sliderRef = useRef(null);
   const pauseRef = useRef(false);
 
-  // Automatically slide services on mobile
   useEffect(() => {
     const slider = sliderRef.current;
     if (!slider) return;
@@ -137,7 +136,6 @@ export default function Services() {
 
   return (
     <section className="services section-padding" id="services">
-
       <div className="services-heading">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -161,8 +159,9 @@ export default function Services() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
         >
-          Every event has a story. We help turn yours
-          into an experience worth remembering.
+          From wedding photography and pre-wedding shoots
+          to birthday decorations and complete event management
+          in Nellore, every celebration has a story worth remembering.
         </motion.p>
       </div>
 
@@ -183,10 +182,7 @@ export default function Services() {
           pauseRef.current = false;
         }}
       >
-        <div
-          className="services-grid"
-          ref={sliderRef}
-        >
+        <div className="services-grid" ref={sliderRef}>
           {services.map((service) => {
             const Icon = service.icon;
 
@@ -199,7 +195,7 @@ export default function Services() {
                 <div className="service-image">
                   <img
                     src={service.image}
-                    alt={`TEDDY EVENTS - ${service.title}`}
+                    alt={`${service.title} by TEDDY EVENTS in Nellore`}
                     loading="lazy"
                   />
 
@@ -248,7 +244,6 @@ export default function Services() {
       <p className="services-swipe-hint">
         SWIPE TO EXPLORE OUR SERVICES
       </p>
-
     </section>
   );
 }
