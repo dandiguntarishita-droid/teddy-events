@@ -20,7 +20,7 @@ import "./styles/responsive.css";
 function App() {
   useEffect(() => {
     document.title =
-      "TEDDY EVENTS | Creating Moments, Crafting Memories";
+      "TEDDY EVENTS Nellore | Wedding & Event Photography";
 
     document.documentElement.style.scrollBehavior = "smooth";
   }, []);
