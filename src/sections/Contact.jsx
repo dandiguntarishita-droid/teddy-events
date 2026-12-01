@@ -14,28 +14,28 @@ import { FaInstagram } from "react-icons/fa";
 const contacts = [
   {
     title: "WhatsApp",
-    description: "Chat with us directly",
+    description: "Chat with TEDDY EVENTS about your celebration",
     detail: "+91 89780 24363",
     icon: MessageCircle,
     link: "https://wa.me/918978024363",
   },
   {
     title: "Call Us",
-    description: "Let's talk about your event",
+    description: "Discuss wedding and event arrangements",
     detail: "+91 89780 24363",
     icon: Phone,
     link: "tel:+918978024363",
   },
   {
     title: "Email",
-    description: "Send us your thoughts",
+    description: "Send us your event enquiries",
     detail: "saiteddy2000@gmail.com",
     icon: Mail,
     link: "mailto:saiteddy2000@gmail.com",
   },
   {
     title: "Instagram",
-    description: "Explore our social presence",
+    description: "Explore our event photography and decorations",
     detail: "@teddy_events_and_photography",
     icon: FaInstagram,
     link: "https://www.instagram.com/teddy_events_and_photography?evlk=enc1bXBhdjN3MGc2",
@@ -44,7 +44,11 @@ const contacts = [
 
 export default function Contact() {
   return (
-    <section className="contact section-padding" id="contact">
+    <section
+      className="contact section-padding"
+      id="contact"
+      aria-label="Contact TEDDY EVENTS in Nellore"
+    >
       <div className="contact-container">
         <motion.div
           className="contact-heading"
@@ -67,15 +71,16 @@ export default function Contact() {
           </h2>
 
           <p>
-            Have a celebration in mind?
-            We'd love to hear from you.
-            Connect with TEDDY EVENTS and let's
-            create something beautiful together.
+            Planning a wedding, birthday, engagement, reception
+            or special celebration? TEDDY EVENTS offers event
+            photography, videography and celebration services
+            in Nellore, Andhra Pradesh. Get in touch with us
+            to discuss your event and create beautiful memories.
           </p>
 
           <div className="contact-location">
             <MapPin size={19} />
-            <span>Andhra Pradesh, India</span>
+            <span>Nellore, Andhra Pradesh, India</span>
           </div>
         </motion.div>
 
@@ -95,6 +100,7 @@ export default function Contact() {
                 rel="noopener noreferrer"
                 className="contact-card"
                 key={contact.title}
+                aria-label={`${contact.title}: ${contact.detail}`}
                 initial={{ opacity: 0, x: 35 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
