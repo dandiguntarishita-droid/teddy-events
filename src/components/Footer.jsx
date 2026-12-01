@@ -1,5 +1,5 @@
 
-import { ArrowUpRight, Phone, Mail, Heart } from "lucide-react";
+import { ArrowUpRight, Phone, Mail, Heart, MapPin } from "lucide-react";
 import { FaInstagram } from "react-icons/fa";
 
 const currentYear = new Date().getFullYear();
@@ -9,15 +9,17 @@ export default function Footer() {
     <footer className="footer">
       <div className="footer-main">
         <div className="footer-brand">
-          <a href="#home" className="footer-logo">
+          <a href="#home" className="footer-logo" aria-label="TEDDY EVENTS home">
             <span>TEDDY</span>
             <small>EVENTS</small>
           </a>
 
           <p>
-            Creating Moments. Crafting Memories.
-            We turn your special occasions into
-            beautiful experiences worth remembering.
+            TEDDY EVENTS – Creating Moments. Crafting Memories.
+            We provide wedding celebrations, birthday decorations,
+            event photography and videography in Nellore,
+            Andhra Pradesh, creating beautiful experiences
+            worth remembering.
           </p>
 
           <a
@@ -42,11 +44,12 @@ export default function Footer() {
 
         <div className="footer-links">
           <h3>Our Services</h3>
-          <a href="#services">Weddings</a>
-          <a href="#services">Birthdays</a>
-          <a href="#services">Engagements</a>
-          <a href="#services">Receptions</a>
-          <a href="#services">Photography</a>
+          <a href="#services">Wedding Celebrations</a>
+          <a href="#services">Birthday Celebrations</a>
+          <a href="#services">Engagement Ceremonies</a>
+          <a href="#services">Reception Events</a>
+          <a href="#services">Photography & Videography</a>
+          <a href="#services">Complete Event Management</a>
         </div>
 
         <div className="footer-contact">
@@ -70,6 +73,11 @@ export default function Footer() {
             WhatsApp Us
             <ArrowUpRight size={17} />
           </a>
+
+          <p className="footer-location">
+            <MapPin size={17} />
+            Nellore, Andhra Pradesh, India
+          </p>
         </div>
       </div>
 
